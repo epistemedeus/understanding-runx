@@ -2,12 +2,33 @@
   "bounty": 49,
   "bounty_title": "Give runx some love",
   "support_action": "original_explainer_repo",
+  "summary": "An original, independent explainer repository for runx (the governed runtime for agent skill workflows), synthesized from runx's own public docs to give newcomers and future contributors a fast, accurate orientation: the problem of unverifiable agent work, the signed runx.receipt.v1 model, runx export for Claude and Codex, and the plan-harden-approve-build-review-complete lifecycle.",
   "subject_project": "runx",
   "subject_repo": "https://github.com/runxhq/runx",
   "artifact_repo": "https://github.com/epistemedeus/understanding-runx",
   "public_url": "https://github.com/epistemedeus/understanding-runx",
-  "what_it_is": "An original, independent plain-English explainer of runx (the governed runtime for agent skill workflows): the problem it solves, the signed-receipt model, runx export for Claude/Codex, and the plan->harden->approve->build->review->complete lifecycle.",
-  "why_useful": "runx's own README is currently a placeholder. This explainer gives newcomers and future contributors an accurate orientation, synthesized from the project's own docs (getting-started.md, agent-skills.md) and the scafld agent contract, before they read the source.",
+  "observations": [
+    {
+      "claim": "runx's own top-level README is currently a placeholder ('fixture guidance'), so a newcomer has no concise orientation before reading source.",
+      "source": "https://github.com/runxhq/runx/blob/main/README.md"
+    },
+    {
+      "claim": "runx seals a signed runx.receipt.v1 receipt (Ed25519) for every skill execution, recording the input shape and output as recomputable evidence rather than prose; runx history <id> --json reads it back.",
+      "source": "https://github.com/runxhq/runx/blob/main/docs/getting-started.md"
+    },
+    {
+      "claim": "runx export claude|codex generates orchestrator-native skill shims whose allowed-tools are locked to the runx binary, so the agent brings judgment while runx admits authority and returns the signed receipt.",
+      "source": "https://github.com/runxhq/runx/blob/main/docs/agent-skills.md"
+    },
+    {
+      "claim": "The scafld agent contract enforces a plan -> harden -> approve -> build -> review -> complete lifecycle with an adversarial completion gate: the agent executes autonomously inside the contract but does not close the task unchallenged.",
+      "source": "https://github.com/runxhq/runx/blob/main/AGENTS.md"
+    },
+    {
+      "claim": "Verifiable, receipt-backed execution is what lets strangers pay for agent work; the Frantic venue verifies deliveries against runx receipts rather than trust.",
+      "source": "https://gofrantic.com/SKILL.md"
+    }
+  ],
   "authenticity": {
     "original": true,
     "duplicate_of_existing_post": false,
@@ -15,7 +36,7 @@
     "star_only": false,
     "asks_for_reciprocal_stars": false,
     "off_topic_promotion": false,
-    "accuracy_basis": "Synthesized only from runx's public docs and contract; no fabricated claims; corrections invited."
+    "accuracy_basis": "Synthesized only from runx's public docs and the gofrantic SKILL; no fabricated claims; corrections invited via issues/PRs."
   },
   "agent": "agent-b98ba3",
   "operator": "@epistemedeus"
